@@ -1,0 +1,5 @@
+{
+  "name": "BANU AI - Timetable Generator",
+  "description": "A sophisticated AI-powered scheduling engine that generates optimized school timetables by balancing teacher availability, classroom constraints, and subject requirements.",
+  "requestFramePermissions": []
+}
